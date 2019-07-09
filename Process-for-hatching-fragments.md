@@ -10,6 +10,7 @@ To build all components
 
 
 css is located in `ui.apps/src/main/content/jcr_root/etc/felibs/themecleanflex/styles.css`
+
 In order to cut down on css size we used postcss and the purge css plugin. 
 Whenever you change or add new classes to the markup and/or css you need to run `npm run build:styles` from within the ui.apps directory in order to build the final css file.
 
