@@ -8,7 +8,6 @@ To build a specific component.
 To build all components
 `percli hatch *`
 
-
 css is located in `ui.apps/src/main/content/jcr_root/etc/felibs/themecleanflex/styles.css`
 
 In order to cut down on css size we used postcss and the purge css plugin. 
@@ -19,3 +18,5 @@ The component library is created with the buildscripts in `ui.apps/src/main/cont
 
 `npm run build:componentlibrary`
 
+After making any changes you will need to upload the package to your server, run:
+`percli compile -d`
