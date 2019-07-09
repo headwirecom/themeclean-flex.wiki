@@ -18,5 +18,6 @@ The component library is created with the buildscripts in `ui.apps/src/main/cont
 
 `npm run build:componentlibrary`
 
-After making any changes you will need to upload the package to your server, run:
+After making any changes you will need to upload the package to your local instance, run:
+
 `percli compile -d`
