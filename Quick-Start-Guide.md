@@ -1,4 +1,3 @@
-## Themeclean Flex Quick Start Guide
 ### Installation
 First install a local Peregrine CMS instance using this guide: [Peregrine CMS Quick Start Guide](https://github.com/headwirecom/peregrine-cms/wiki/Quick-Start)
 
