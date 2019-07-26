@@ -27,6 +27,8 @@ You should now see your site listed in sites explorer.
 4. Choose `<sitename>` as the template to create a blank page (templates can be created/edited in the admin/templates dashboard area). Click Next.
 5. Choose a name for the page. Click Next and Finish.
 
+You should now see your page listed in the sites explorer.
+
 ### Editing a Page
 Open the page editor by clicking on the name of a page
 - Available components are shown in the pane on the right side of the editor
