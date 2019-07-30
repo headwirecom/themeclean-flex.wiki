@@ -1,6 +1,13 @@
 ### Installation
 First install a local Peregrine CMS instance using this guide: [Peregrine CMS Quick Start Guide](https://github.com/headwirecom/peregrine-cms/wiki/Quick-Start)
 
+Make sure you have the following tools installed:
+
+- nodejs/npm (8+)
+- java8+
+- mvn3+
+- git
+
 Next Install Themeclean flex
 ```
 git clone https://github.com/headwirecom/themeclean-flex.git
